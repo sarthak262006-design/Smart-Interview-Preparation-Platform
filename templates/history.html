@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>History</title>
+
+<style>
+
+body{
+    background:#0b1120;
+    color:white;
+    font-family:Segoe UI;
+    padding:40px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th,td{
+    padding:15px;
+    border:1px solid #334155;
+}
+
+th{
+    background:#1e293b;
+}
+
+tr{
+    background:#111827;
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📊 Interview History</h1>
+
+<table>
+
+<tr>
+<th>ID</th>
+<th>Subject</th>
+<th>Score</th>
+</tr>
+
+{% for row in data %}
+
+<tr>
+<td>{{ row[0] }}</td>
+<td>{{ row[1] }}</td>
+<td>{{ row[2] }}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,289 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SIPP AI Dashboard</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0b1120;
+    color:white;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:270px;
+    height:100vh;
+    background:#111827;
+    border-right:1px solid rgba(255,255,255,.08);
+    padding:25px;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#38bdf8;
+    margin-bottom:40px;
+}
+
+.sidebar a{
+    display:block;
+    color:#cbd5e1;
+    text-decoration:none;
+    padding:14px;
+    border-radius:12px;
+    margin-bottom:10px;
+    transition:.3s;
+}
+
+.sidebar a:hover{
+    background:#1e293b;
+    color:white;
+}
+
+.sidebar i{
+    width:25px;
+}
+
+/* MAIN */
+
+.main{
+    margin-left:270px;
+    padding:40px;
+}
+
+/* HERO */
+
+.hero{
+    background:linear-gradient(
+    135deg,
+    #2563eb,
+    #06b6d4
+    );
+
+    border-radius:25px;
+
+    padding:40px;
+
+    margin-bottom:35px;
+}
+
+.hero h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+/* STATS */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    margin-bottom:40px;
+}
+
+.card{
+    background:#111827;
+    padding:25px;
+    border-radius:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h2{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+/* SUBJECTS */
+
+.section-title{
+    margin-bottom:20px;
+}
+
+.subject-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.subject{
+    background:#111827;
+    border-radius:20px;
+    padding:35px;
+    text-align:center;
+    transition:.3s;
+}
+
+.subject:hover{
+    transform:translateY(-10px);
+}
+
+.subject a{
+    text-decoration:none;
+    color:white;
+}
+
+.subject i{
+    font-size:50px;
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.subject p{
+    color:#94a3b8;
+    margin-top:10px;
+}
+
+/* FOOTER */
+
+.footer{
+    margin-top:50px;
+    text-align:center;
+    color:#94a3b8;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">
+        SIPP AI
+    </div>
+
+    <a href="/">
+        <i class="fa-solid fa-house"></i>
+        Home
+    </a>
+
+    <a href="/history">
+        <i class="fa-solid fa-chart-line"></i>
+        Score History
+    </a>
+
+    <a href="/download_report">
+        <i class="fa-solid fa-file-pdf"></i>
+        Download Report
+    </a>
+
+    <a href="/login">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        Logout
+    </a>
+
+</div>
+
+<div class="main">
+
+    <div class="hero">
+
+        <h1>Welcome Sarthak 👋</h1>
+
+        <p>
+            AI Powered Technical Interview Preparation Platform
+        </p>
+
+    </div>
+
+    <div class="stats">
+
+        <div class="card">
+            <h2>500+</h2>
+            <p>Interview Questions</p>
+        </div>
+
+        <div class="card">
+            <h2>Gemini AI</h2>
+            <p>Smart Evaluation Engine</p>
+        </div>
+
+        <div class="card">
+            <h2>4</h2>
+            <p>Technical Subjects</p>
+        </div>
+
+        <div class="card">
+            <h2>24/7</h2>
+            <p>Practice Access</p>
+        </div>
+
+    </div>
+
+    <h2 class="section-title">
+        🚀 Start Interview Practice
+    </h2>
+
+    <div class="subject-grid">
+
+        <div class="subject">
+            <a href="/generate/Python">
+                <i class="fa-brands fa-python"></i>
+                <h3>Python</h3>
+                <p>Practice Python Interviews</p>
+            </a>
+        </div>
+
+        <div class="subject">
+            <a href="/generate/DBMS">
+                <i class="fa-solid fa-database"></i>
+                <h3>DBMS</h3>
+                <p>Database Concepts & Queries</p>
+            </a>
+        </div>
+
+        <div class="subject">
+            <a href="/generate/Operating System">
+                <i class="fa-solid fa-server"></i>
+                <h3>Operating System</h3>
+                <p>OS Interview Preparation</p>
+            </a>
+        </div>
+
+        <div class="subject">
+            <a href="/generate/Computer Networks">
+                <i class="fa-solid fa-network-wired"></i>
+                <h3>Computer Networks</h3>
+                <p>Networking Interview Practice</p>
+            </a>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        © 2026 Smart Interview Preparation Platform | Developed By Sarthak Shetti
+    </div>
+
+</div>
+
+</body>
+</html>
+```

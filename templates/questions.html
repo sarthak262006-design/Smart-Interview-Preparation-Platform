@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>{{ topic }} Interview</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0b1120;
+    color:white;
+    min-height:100vh;
+}
+
+.header{
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+    padding:40px;
+    text-align:center;
+}
+
+.header h1{
+    font-size:40px;
+}
+
+.header p{
+    margin-top:10px;
+}
+
+.container{
+    max-width:1000px;
+    margin:40px auto;
+    padding:20px;
+}
+
+.question-card{
+    background:#111827;
+    padding:25px;
+    border-radius:20px;
+    margin-bottom:25px;
+    border:1px solid rgba(255,255,255,.05);
+}
+
+.question-card h3{
+    margin-bottom:15px;
+    color:#38bdf8;
+}
+
+textarea{
+    width:100%;
+    min-height:120px;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#1e293b;
+    color:white;
+    resize:none;
+    outline:none;
+}
+
+.submit-btn{
+    width:100%;
+    padding:16px;
+    border:none;
+    border-radius:15px;
+    background:#2563eb;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.submit-btn:hover{
+    background:#1d4ed8;
+    transform:translateY(-3px);
+}
+
+.back{
+    display:inline-block;
+    margin-top:20px;
+    color:#38bdf8;
+    text-decoration:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+
+    <h1>🤖 {{ topic }} Interview</h1>
+
+    <p>
+        Answer all questions and get AI Evaluation
+    </p>
+
+</div>
+
+<div class="container">
+
+<form method="POST" action="/submit_answers">
+
+    <input type="hidden" name="topic" value="{{ topic }}">
+
+    {% for q in questions %}
+
+    <div class="question-card">
+
+        <h3>
+            Question {{ loop.index }}
+        </h3>
+
+        <p style="margin-bottom:15px;">
+            {{ q }}
+        </p>
+
+        <textarea
+            name="answer{{ loop.index }}"
+            placeholder="Write your answer here..."
+            required>
+        </textarea>
+
+    </div>
+
+    {% endfor %}
+
+    <button class="submit-btn">
+        🚀 Submit Answers
+    </button>
+
+</form>
+
+<a href="/login" class="back">
+    ← Back To Dashboard
+</a>
+
+</div>
+
+</body>
+</html>
